@@ -5,6 +5,7 @@ Section.jsx - react fragment негізінге жасалған секция к
 App.jsx - таск 2 ні іске қосатын негізгі компонент
 
 
+
 #как запускать?
 1 - cd task2
 2 - npm install
